@@ -1,0 +1,4 @@
+Welcome to the LearnGHpublic wiki!
+# Overview
+## GitHub is the world’s favorite code repository site. Backed by Git, it makes working with the distributed source control accessible for all developers. In 2022, it has over 70 million developers working on projects and sharing code over 200 million repositories. In this course, GitHub Fundamentals, you'll learn all you need to know to use GitHub effectively as a developer and make GitHub part of your daily routine of managing your code and your work. First, you'll explore repositories and the many actions you can do with them. Next, you’ll see how to create and manage branches, work with pull requests, and learn about the GitHub flow to manage your changes.
+#### Finally, you’ll learn about the collaborative features in GitHub such as issues and the GitHub Wiki. After watching this course, you’ll have a solid understanding of what GitHub can do for you as a developer.
