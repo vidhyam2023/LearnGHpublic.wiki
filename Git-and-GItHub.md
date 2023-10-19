@@ -1,2 +1,5 @@
 # Git and Github
 ###  Now that we have set the expectations right, let's look at what Git and GitHub are and what is their relation. Git is in essence a source control system, a very popular one, as already mentioned, and a very widely adopted one as well. It allows many users, even distributed, to work on small and large software projects in a very simple yet powerful way. Git is a distributed source management system. 
+
+***
+### Now before we start exploring and using Git, let's make sure your machine has everything installed for use with Git. Again, although we'll be using GitHub, not everything is possible in the interface from GitHub, so we'll need to install some local tools as well. Git is available for everyone. It's widely supported on all operating systems, so no matter if you're using Windows, macOS, or Linux, 
