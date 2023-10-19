@@ -1,0 +1,2 @@
+# Git and Github
+###  Now that we have set the expectations right, let's look at what Git and GitHub are and what is their relation. Git is in essence a source control system, a very popular one, as already mentioned, and a very widely adopted one as well. It allows many users, even distributed, to work on small and large software projects in a very simple yet powerful way. Git is a distributed source management system. 
