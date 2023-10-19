@@ -1,2 +1,2 @@
-* [Home Page] Home
-* [quick Start] 
+* [Home](https://github.com/vidhyam2023/LearnGHpublic/wiki)
+* 
